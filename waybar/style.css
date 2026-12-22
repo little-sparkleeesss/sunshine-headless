@@ -1,0 +1,33 @@
+* {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 13px;
+}
+
+window#waybar {
+  background: rgba(24, 24, 27, 0.92);
+  color: #f4f4f5;
+}
+
+#workspaces button {
+  padding: 0 8px;
+  background: transparent;
+  color: #f4f4f5;
+  border: none;
+}
+
+#workspaces button.focused {
+  background: #3b82f6;
+  color: #ffffff;
+}
+
+#window {
+  padding: 0 8px;
+}
+
+#tray {
+  padding: 0 8px;
+}
+
+#clock {
+  padding: 0 12px;
+}
